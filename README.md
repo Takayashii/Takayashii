@@ -5,7 +5,7 @@
 </picture>
 
 <a href="https://debuff.club">Website</a> ·
-<a href="https://dc.debuff.club">Discord</a> ·
+<a href="https://discord.com/users/959071719350468619">Discord</a> ·
 <a href="https://guns.lol/Takayashii">Bio Page</a> 
 
 ---
@@ -16,7 +16,7 @@ My name is Szymon & Java is my primary language. On the Minecraft side, I build 
 from a single plugin to the entire server network. 
 I also create things outside of Minecraft like simple applications, scripts and other cool things.
 
-I am currently working on Debuff Network.
+I am currently working on Cleanify.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
