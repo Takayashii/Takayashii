@@ -1,38 +1,41 @@
-﻿{
-  "name": "Takayashii",
-  "handle": "Takayashii",
+{
+  "$comment": "Edit this file, then run: node profile/render.mjs (or let the GitHub Action do it). Numbers come from GitHub via profile/fetch.mjs.",
+  "username": "Takayashii",
+  "headerName": "TAKAYASHII",
+  "fullName": "Takayashii",
   "role": "Founder @ roselia.land",
-  "tagline": "Erase My Social",
+  "company": "",
   "location": "Poland",
-  "website": "https://github.com/Takayashii",
+  "tagline": "Erase My Social.",
   "about": [
-    { "when": "now", "text": "Building Cleanify and Roselia" },
-    { "when": "2020", "text": "Taking on online commissions" },
-    { "when": "2019", "text": "Gaining experience in graphic design and video editing" },
-    { "when": "2017", "text": "First small projects and learning" },
-    { "when": "2016", "text": "Discovered a passion for the web" }
+    { "message": "building Cleanify and Roselia", "when": "now" },
+    { "message": "taking on online commissions", "when": "2020" },
+    { "message": "gaining experience in graphic design and video editing", "when": "2019" },
+    { "message": "first small projects and learning", "when": "2017" },
+    { "message": "discovered a passion for the web", "when": "2016" }
   ],
+  "stack": [],
   "projects": [
     {
       "name": "Cleanify",
-      "description": "Clean, modern and futuristic Spicetify theme with an integrated lyrics extension.",
       "url": "https://github.com/Takayashii/Cleanify",
-      "meta": "JavaScript · 4 stars"
+      "description": "Clean, modern and futuristic Spicetify theme with an integrated lyrics extension.",
+      "language": "JavaScript",
+      "tags": ["spicetify", "theme", "spotify"]
     },
     {
       "name": "Roselia",
-      "description": "An organization I created, building diverse things across the web.",
       "url": "https://github.com/Takayashii/Roselia",
-      "meta": "Organization"
+      "description": "An organization I created, building diverse things across the web.",
+      "language": "Web",
+      "tags": ["organization", "creative", "web"]
     }
   ],
   "links": [
-    { "label": "GitHub", "handle": "Takayashii", "url": "https://github.com/Takayashii" },
-    { "label": "Discord", "handle": "discord.com/users/9590...", "url": "https://discord.com/users/959071719350468619" },
-    { "label": "Steam", "handle": "steamcommunity.com/id/takayashii", "url": "https://steamcommunity.com/id/takayashii/" }
+    { "name": "GitHub", "url": "https://github.com/Takayashii", "icon": "github", "label": "Takayashii" },
+    { "name": "Discord", "url": "https://discord.com/users/959071719350468619", "icon": "discord", "label": "Takayashii" },
+    { "name": "Steam", "url": "https://steamcommunity.com/id/takayashii/", "icon": "steam", "label": "/id/takayashii" }
   ],
-  "theme": {
-    "dark": { "bg": "#0D0D0D", "card": "#141414", "cardAlt": "#191919", "border": "#2A2A2A", "text": "#F5F5F5", "muted": "#A1A1A1", "accent": "#FFFFFF", "accentSoft": "#2E2E2E", "dot": "#3A3A3A" },
-    "light": { "bg": "#FAFAFA", "card": "#FFFFFF", "cardAlt": "#F2F2F2", "border": "#DCDCDC", "text": "#111111", "muted": "#666666", "accent": "#111111", "accentSoft": "#E8E8E8", "dot": "#D0D0D0" }
-  }
+  "excludeRepos": [],
+  "languageColors": {}
 }
