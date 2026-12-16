@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+<defs>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, Arial, sans-serif; }
+    .label { font-size: 13px; font-weight: 700; fill: #666666; letter-spacing: 1.4px; }
+    .title { font-size: 28px; font-weight: 700; fill: #111111; }
+    .sub { font-size: 16px; font-weight: 400; fill: #666666; }
+    .small { font-size: 13px; font-weight: 400; fill: #666666; }
+  </style>
+</defs>
+<rect x="0.5" y="0.5" width="1199" height="259" rx="18" fill="#FFFFFF" stroke="#DCDCDC"/>
+
+<text x="56" y="64" class="label">PROFILE</text>
+<text x="56" y="136" style="font-size:54px;font-weight:700;fill:#111111">Takayashii</text>
+<text x="56" y="176" style="font-size:22px;fill:#666666">Founder @ roselia.land</text>
+<text x="56" y="218" style="font-size:18px;fill:#666666">“Erase My Social”</text>
+<g transform="translate(980,48)">
+  <rect x="0" y="0" width="164" height="164" rx="24" fill="none" stroke="#DCDCDC" stroke-width="1.5"/>
+  <rect x="24" y="24" width="116" height="116" rx="18" fill="none" stroke="#DCDCDC" stroke-width="1.5"/>
+  <rect x="50" y="50" width="64" height="64" rx="14" fill="#E8E8E8" stroke="#111111" stroke-width="1.5"/>
+  <text x="82" y="92" text-anchor="middle" style="font-size:30px;font-weight:700;fill:#111111">T</text>
+</g>
+<circle cx="930" cy="208" r="4" fill="#111111"/>
+<circle cx="948" cy="208" r="4" fill="#666666" opacity="0.45"/>
+<circle cx="966" cy="208" r="4" fill="#666666" opacity="0.2"/>
+</svg>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="590" height="170" viewBox="0 0 590 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+<defs>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, Arial, sans-serif; }
+    .label { font-size: 13px; font-weight: 700; fill: #666666; letter-spacing: 1.4px; }
+    .title { font-size: 28px; font-weight: 700; fill: #111111; }
+    .sub { font-size: 16px; font-weight: 400; fill: #666666; }
+    .small { font-size: 13px; font-weight: 400; fill: #666666; }
+  </style>
+</defs>
+<rect x="0.5" y="0.5" width="589" height="169" rx="18" fill="#FFFFFF" stroke="#DCDCDC"/>
+<text x="36" y="46" style="font-size:22px;font-weight:700;fill:#111111">Roselia</text>
+<text x="554" y="46" text-anchor="end" style="font-size:13px;fill:#666666">Organization</text>
+<text x="36" y="78" style="font-size:14px;fill:#666666">An organization I created, building diverse things</text>
+<text x="36" y="100" style="font-size:14px;fill:#666666">across the web.</text>
+<text x="36" y="144" style="font-size:12px;fill:#666666;font-family:'Consolas','Courier New',monospace">github.com/Takayashii/Roselia</text>
+<g transform="translate(534,122)" stroke="#666666" stroke-width="1.5"><line x1="0" y1="16" x2="16" y2="0"/><polyline points="4,0 16,0 16,12" fill="none"/></g>
+</svg>

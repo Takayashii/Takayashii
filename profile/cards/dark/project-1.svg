@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="590" height="170" viewBox="0 0 590 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+<defs>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, Arial, sans-serif; }
+    .label { font-size: 13px; font-weight: 700; fill: #A1A1A1; letter-spacing: 1.4px; }
+    .title { font-size: 28px; font-weight: 700; fill: #F5F5F5; }
+    .sub { font-size: 16px; font-weight: 400; fill: #A1A1A1; }
+    .small { font-size: 13px; font-weight: 400; fill: #A1A1A1; }
+  </style>
+</defs>
+<rect x="0.5" y="0.5" width="589" height="169" rx="18" fill="#141414" stroke="#2A2A2A"/>
+<text x="36" y="46" style="font-size:22px;font-weight:700;fill:#F5F5F5">Cleanify</text>
+<text x="554" y="46" text-anchor="end" style="font-size:13px;fill:#A1A1A1">JavaScript · 4 stars</text>
+<text x="36" y="78" style="font-size:14px;fill:#A1A1A1">Clean, modern and futuristic Spicetify theme with an</text>
+<text x="36" y="100" style="font-size:14px;fill:#A1A1A1">integrated lyrics extension.</text>
+<text x="36" y="144" style="font-size:12px;fill:#A1A1A1;font-family:'Consolas','Courier New',monospace">github.com/Takayashii/Cleanify</text>
+<g transform="translate(534,122)" stroke="#A1A1A1" stroke-width="1.5"><line x1="0" y1="16" x2="16" y2="0"/><polyline points="4,0 16,0 16,12" fill="none"/></g>
+</svg>

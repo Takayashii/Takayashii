@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="590" height="220" viewBox="0 0 590 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+<defs>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, Arial, sans-serif; }
+    .label { font-size: 13px; font-weight: 700; fill: #A1A1A1; letter-spacing: 1.4px; }
+    .title { font-size: 28px; font-weight: 700; fill: #F5F5F5; }
+    .sub { font-size: 16px; font-weight: 400; fill: #A1A1A1; }
+    .small { font-size: 13px; font-weight: 400; fill: #A1A1A1; }
+  </style>
+</defs>
+<rect x="0.5" y="0.5" width="589" height="219" rx="18" fill="#141414" stroke="#2A2A2A"/>
+<text x="40" y="52" class="label">MOST USED LANGUAGES</text>
+<defs><clipPath id="langbar"><rect x="40" y="86" width="510" height="14" rx="7"/></clipPath></defs><g clip-path="url(#langbar)"><rect x="40.0" y="86" width="444.6" height="14" fill="#F5F5F5"/><rect x="484.6" y="86" width="63.4" height="14" fill="#CFCFCF"/><rect x="548.1" y="86" width="4.0" height="14" fill="#A8A8A8"/><rect x="552.1" y="86" width="4.0" height="14" fill="#7E7E7E"/></g>
+<circle cx="46.0" cy="132" r="5" fill="#F5F5F5"/>
+<text x="60.0" y="136" style="font-size:14px;fill:#F5F5F5">JavaScript</text>
+<text x="190.0" y="136" style="font-size:14px;fill:#A1A1A1">87%</text>
+<circle cx="301.0" cy="132" r="5" fill="#CFCFCF"/>
+<text x="315.0" y="136" style="font-size:14px;fill:#F5F5F5">CSS</text>
+<text x="445.0" y="136" style="font-size:14px;fill:#A1A1A1">12%</text>
+<circle cx="46.0" cy="160" r="5" fill="#A8A8A8"/>
+<text x="60.0" y="164" style="font-size:14px;fill:#F5F5F5">Python</text>
+<text x="190.0" y="164" style="font-size:14px;fill:#A1A1A1">0%</text>
+<circle cx="301.0" cy="160" r="5" fill="#7E7E7E"/>
+<text x="315.0" y="164" style="font-size:14px;fill:#F5F5F5">Batchfile</text>
+<text x="445.0" y="164" style="font-size:14px;fill:#A1A1A1">0%</text>
+</svg>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="590" height="220" viewBox="0 0 590 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+<defs>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, Arial, sans-serif; }
+    .label { font-size: 13px; font-weight: 700; fill: #666666; letter-spacing: 1.4px; }
+    .title { font-size: 28px; font-weight: 700; fill: #111111; }
+    .sub { font-size: 16px; font-weight: 400; fill: #666666; }
+    .small { font-size: 13px; font-weight: 400; fill: #666666; }
+  </style>
+</defs>
+<rect x="0.5" y="0.5" width="589" height="219" rx="18" fill="#FFFFFF" stroke="#DCDCDC"/>
+<text x="40" y="52" class="label">GITHUB STATS</text>
+<text x="91.0" y="118" text-anchor="middle" style="font-size:32px;font-weight:700;fill:#111111">74</text>
+<text x="91.0" y="148" text-anchor="middle" style="font-size:10px;font-weight:700;fill:#666666;letter-spacing:0.8px">COMMITS</text>
+<text x="193.0" y="118" text-anchor="middle" style="font-size:32px;font-weight:700;fill:#111111">7</text>
+<text x="193.0" y="148" text-anchor="middle" style="font-size:10px;font-weight:700;fill:#666666;letter-spacing:0.8px">PULL</text>
+<text x="193.0" y="162" text-anchor="middle" style="font-size:10px;font-weight:700;fill:#666666;letter-spacing:0.8px">REQUESTS</text>
+<text x="295.0" y="118" text-anchor="middle" style="font-size:32px;font-weight:700;fill:#111111">0</text>
+<text x="295.0" y="148" text-anchor="middle" style="font-size:10px;font-weight:700;fill:#666666;letter-spacing:0.8px">ISSUES</text>
+<text x="397.0" y="118" text-anchor="middle" style="font-size:32px;font-weight:700;fill:#111111">4</text>
+<text x="397.0" y="148" text-anchor="middle" style="font-size:10px;font-weight:700;fill:#666666;letter-spacing:0.8px">STARS</text>
+<text x="499.0" y="118" text-anchor="middle" style="font-size:32px;font-weight:700;fill:#111111">5</text>
+<text x="499.0" y="148" text-anchor="middle" style="font-size:10px;font-weight:700;fill:#666666;letter-spacing:0.8px">PUBLIC</text>
+<text x="499.0" y="162" text-anchor="middle" style="font-size:10px;font-weight:700;fill:#666666;letter-spacing:0.8px">REPOS</text>
+<text x="40" y="198" class="small">Last 12 months · 84 contributions</text>
+</svg>

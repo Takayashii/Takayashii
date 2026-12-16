@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="440" viewBox="0 0 1200 440" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+<defs>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, Arial, sans-serif; }
+    .label { font-size: 13px; font-weight: 700; fill: #666666; letter-spacing: 1.4px; }
+    .title { font-size: 28px; font-weight: 700; fill: #111111; }
+    .sub { font-size: 16px; font-weight: 400; fill: #666666; }
+    .small { font-size: 13px; font-weight: 400; fill: #666666; }
+  </style>
+</defs>
+<rect x="0.5" y="0.5" width="1199" height="439" rx="18" fill="#FFFFFF" stroke="#DCDCDC"/>
+<text x="56" y="58" class="label">ABOUT / GIT LOG</text>
+<text x="56" y="92" class="sub">A short timeline of what shaped my path.</text>
+<line x1="88" y1="118" x2="88" y2="358" stroke="#DCDCDC" stroke-width="2"/>
+<circle cx="88" cy="126" r="7" fill="#111111" stroke="#111111" stroke-width="2"/>
+<text x="122" y="131" style="font-size:15px;font-weight:700;fill:#111111;font-family:'Consolas','Courier New',monospace">now</text>
+<text x="190" y="131" style="font-size:16px;fill:#666666">Building Cleanify and Roselia</text>
+<circle cx="88" cy="182" r="5" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+<text x="122" y="187" style="font-size:15px;font-weight:700;fill:#111111;font-family:'Consolas','Courier New',monospace">2020</text>
+<text x="190" y="187" style="font-size:16px;fill:#666666">Taking on online commissions</text>
+<circle cx="88" cy="238" r="5" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+<text x="122" y="243" style="font-size:15px;font-weight:700;fill:#111111;font-family:'Consolas','Courier New',monospace">2019</text>
+<text x="190" y="243" style="font-size:16px;fill:#666666">Gaining experience in graphic design and video editing</text>
+<circle cx="88" cy="294" r="5" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+<text x="122" y="299" style="font-size:15px;font-weight:700;fill:#111111;font-family:'Consolas','Courier New',monospace">2017</text>
+<text x="190" y="299" style="font-size:16px;fill:#666666">First small projects and learning</text>
+<circle cx="88" cy="350" r="5" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+<text x="122" y="355" style="font-size:15px;font-weight:700;fill:#111111;font-family:'Consolas','Courier New',monospace">2016</text>
+<text x="190" y="355" style="font-size:16px;fill:#666666">Discovered a passion for the web</text>
+</svg>

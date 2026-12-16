@@ -1,0 +1,35 @@
+{
+  "commits": 74,
+  "prs": 7,
+  "issues": 0,
+  "stars": 4,
+  "repos": 5,
+  "totalContributions": 84,
+  "currentStreak": 1,
+  "longestStreak": 2,
+  "longestEnd": "2026-10-04",
+  "langs": [
+    {
+      "name": "JavaScript",
+      "color": "#f1e05a",
+      "size": 3138014
+    },
+    {
+      "name": "CSS",
+      "color": "#663399",
+      "size": 447579
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "size": 10579
+    },
+    {
+      "name": "Batchfile",
+      "color": "#C1F12E",
+      "size": 3064
+    }
+  ],
+  "langTotal": 3599236,
+  "days_count": 366
+}
