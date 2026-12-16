@@ -11,7 +11,7 @@
 </defs>
 <rect x="0.5" y="0.5" width="1199" height="239" rx="18" fill="#FFFFFF" stroke="#DCDCDC"/>
 <text x="56" y="52" class="label">CONTRIBUTIONS</text>
-<text x="56" y="78" class="sub">Last 12 months · 84 total</text>
+<text x="56" y="78" class="sub">Last 12 months · 85 total</text>
 <text x="56" y="82" style="font-size:11px;fill:#666666">Dec</text>
 <text x="88" y="82" style="font-size:11px;fill:#666666">Jan</text>
 <text x="152" y="82" style="font-size:11px;fill:#666666">Feb</text>
@@ -234,7 +234,7 @@
 <rect x="520" y="92" width="13" height="13" rx="3" fill="#EBEBEB"/>
 <rect x="520" y="108" width="13" height="13" rx="3" fill="#EBEBEB"/>
 <rect x="520" y="124" width="13" height="13" rx="3" fill="#EBEBEB"/>
-<rect x="520" y="140" width="13" height="13" rx="3" fill="#EBEBEB"/>
+<rect x="520" y="140" width="13" height="13" rx="3" fill="#C6C6C6"/>
 <rect x="520" y="156" width="13" height="13" rx="3" fill="#4E4E4E"/>
 <rect x="520" y="172" width="13" height="13" rx="3" fill="#EBEBEB"/>
 <rect x="520" y="188" width="13" height="13" rx="3" fill="#EBEBEB"/>
