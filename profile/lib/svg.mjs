@@ -4,33 +4,33 @@ import subsetFont from 'subset-font';
 
 const require = createRequire(import.meta.url);
 
-// Monochrome palette (dark main, light for GitHub light theme).
+// GitHub-dark palette with blue accent.
 export const THEMES = {
   dark: {
-    card: '#0A0A0A',
-    tile: '#141414',
-    border: '#2A2A2A',
-    ink: '#F2F2F2',
-    muted: '#9A9A9A',
-    accent: '#FFFFFF',
-    glow: '#DADADA',
-    empty: '#161616',
-    levels: ['#161616', '#3A3A3A', '#6A6A6A', '#A8A8A8', '#F2F2F2'],
-    art: { frame: '#5A5A5A', body: '#1E1E1E', screen: '#0E0E0E', ui1: '#2A2A2A', ui2: '#444444', accent: '#FFFFFF', accentDim: '#7A7A7A', glow: '#F0F0F0' },
-    langs: ['#F2F2F2', '#C8C8C8', '#9A9A9A', '#6E6E6E', '#4A4A4A', '#303030'],
+    card: '#0D1117',
+    tile: '#161B22',
+    border: '#30363D',
+    ink: '#E6EDF3',
+    muted: '#8B949E',
+    accent: '#58A6FF',
+    glow: '#A5D6FF',
+    empty: '#161B22',
+    levels: ['#161B22', '#0A3060', '#1F6FEB', '#58A6FF', '#A5D6FF'],
+    art: { frame: '#58A6FF', body: '#161B22', screen: '#0D1117', ui1: '#21262D', ui2: '#30363D', accent: '#58A6FF', accentDim: '#1F6FEB', glow: '#A5D6FF' },
+    langs: ['#58A6FF', '#1F6FEB', '#388BFD', '#79C0FF', '#A5D6FF', '#30363D'],
   },
   light: {
-    card: '#FAFAFA',
-    tile: '#F0F0F0',
-    border: '#D8D8D8',
-    ink: '#111111',
-    muted: '#666666',
-    accent: '#111111',
-    glow: '#555555',
-    empty: '#E8E8E8',
-    levels: ['#E8E8E8', '#CFCFCF', '#9F9F9F', '#5F5F5F', '#111111'],
-    art: { frame: '#8A8A8A', body: '#D8D8D8', screen: '#FFFFFF', ui1: '#ECECEC', ui2: '#C8C8C8', accent: '#111111', accentDim: '#A8A8A8', glow: '#F5F5F5' },
-    langs: ['#111111', '#3A3A3A', '#5E5E5E', '#848484', '#AAAAAA', '#D0D0D0'],
+    card: '#FFFFFF',
+    tile: '#F6F8FA',
+    border: '#D0D7DE',
+    ink: '#1F2328',
+    muted: '#656D76',
+    accent: '#0969DA',
+    glow: '#54AEFF',
+    empty: '#EFF2F5',
+    levels: ['#EFF2F5', '#B6E3FF', '#54AEFF', '#0969DA', '#0A3060'],
+    art: { frame: '#0969DA', body: '#F6F8FA', screen: '#FFFFFF', ui1: '#EAEFF2', ui2: '#D0D7DE', accent: '#0969DA', accentDim: '#54AEFF', glow: '#DDF4FF' },
+    langs: ['#0969DA', '#1F6FEB', '#54AEFF', '#388BFD', '#79C0FF', '#D0D7DE'],
   },
 };
 

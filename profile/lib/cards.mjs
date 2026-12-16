@@ -14,44 +14,22 @@ function rng(seed) {
 
 /* ───────────────────────── 1. Header ───────────────────────── */
 export function header(theme, cfg, art) {
-  const c = new Card(1280, 420, theme, { period: 13 });
+  const c = new Card(1280, 360, theme, { period: 13 });
   c.css.push(KF.pop, KF.fade,
     '@keyframes bg{0%{opacity:0}3%{opacity:1}20%{opacity:1}30%{opacity:.28}84%{opacity:.28}90%,100%{opacity:0}}',
-    `@keyframes sweep{0%,30%{transform:translateX(-260px)}46%,100%{transform:translateX(900px)}}`,
+    `@keyframes sweep{0%,30%{transform:translateX(-260px)}46%,100%{transform:translateX(1540px)}}`,
     '.pop{animation-name:pop}.fade{animation-name:fade}.bg{animation-name:bg}.sweep{animation-name:sweep;transform-box:view-box}');
   const t = theme;
   const out = [];
 
-  // Art: a 40x40 grid of squares, 9px pitch. Screen parts fly in and snap.
-  const fx = 30, fy = 30, fp = 9, fs = 7.6;
-  const N = art.size;
-  const groups = art.parts.map(() => []);
-  for (let y = 0; y < N; y++) {
-    for (let x = 0; x < N; x++) {
-      const cell = art.cells[y][x];
-      const px = fx + x * fp, py = fy + y * fp;
-      if (!cell || cell.part != null) {
-        out.push(`<rect x="${px}" y="${py}" width="${fs}" height="${fs}" rx="1.6" fill="${t.empty}"/>`);
-      }
-      if (!cell) continue;
-      if (cell.part != null) {
-        groups[cell.part].push(`<rect x="${px}" y="${py}" width="${fs}" height="${fs}" rx="1.6" fill="${t.art[cell.k]}"/>`);
-      } else {
-        const d = c.delay(0.15 + (y * 1.4 + Math.abs(x - 19.5)) * 0.022);
-        out.push(`<rect class="${anim('pop', d)}" x="${px}" y="${py}" width="${fs}" height="${fs}" rx="1.6" fill="${t.art[cell.k]}"/>`);
-      }
-    }
-  }
-  art.parts.forEach((p, i) => {
-    const off = `translate(${p.dx}px,${p.dy}px) rotate(${p.rot}deg)`;
-    c.css.push(`@keyframes fly${i}{0%{opacity:0;transform:${off} scale(.5)}5%{opacity:1;transform:${off}}14%{transform:${off}}24%{transform:none}84%{opacity:1;transform:none}90%,100%{opacity:0;transform:none}}.fly${i}{animation-name:fly${i}}`);
-    out.push(`<g class="${anim('fly' + i, c.delay(1.2 + i * 0.35))}">${groups[i].join('')}</g>`);
-  });
-
-  // Name on a contribution graph.
-  const gx = 436, gy = 62, gp = 16, gs = 13, cols = 49, rows = 9;
+  // Name on a contribution graph (centered, full-width).
+  const gp = 16, gs = 13, cols = 74, rows = 9;
+  const gridW = cols * gp - (gp - gs);
+  const gridH = rows * gp - (gp - gs);
+  const gx = Math.round((1280 - gridW) / 2);
+  const gy = 64;
   const word = pixelWord(cfg.headerName);
-  const off = { x: 1, y: 1 };
+  const off = { x: Math.floor((cols - word.width) / 2), y: Math.floor((rows - word.height) / 2) };
   const lit = new Set(word.cells.map((p) => `${p.x + off.x},${p.y + off.y}`));
   const rand = rng(cfg.username.length * 7919 + 17);
   const nameRects = [];
@@ -64,28 +42,27 @@ export function header(theme, cfg, art) {
       out.push(`<rect class="${anim('bg', d)}" style="opacity:.28" x="${px}" y="${py}" width="${gs}" height="${gs}" rx="2.4" fill="${t.levels[lvl]}"/>`);
       if (lit.has(`${x},${y}`)) {
         nameRects.push(`<rect x="${px}" y="${py}" width="${gs}" height="${gs}" rx="2.4"/>`);
-        const nd = c.delay(2.1 + x * 0.06 + y * 0.012);
+        const nd = c.delay(1.6 + x * 0.035 + y * 0.02);
         out.push(`<rect class="${anim('pop', nd)}" x="${px}" y="${py}" width="${gs}" height="${gs}" rx="2.4" fill="${t.accent}"/>`);
       }
     }
   }
   // Soft light sweeping across the lit squares.
   out.push(`<defs><clipPath id="nm">${nameRects.join('')}</clipPath><linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="${t.glow}" stop-opacity="0"/><stop offset=".5" stop-color="${t.glow}" stop-opacity=".95"/><stop offset="1" stop-color="${t.glow}" stop-opacity="0"/></linearGradient></defs>`);
-  out.push(`<g clip-path="url(#nm)"><rect class="a sweep ${c.delay(0)}" x="${gx}" y="${gy}" width="180" height="${rows * gp}" fill="url(#sw)" transform="translate(-260 0)"/></g>`);
+  out.push(`<g clip-path="url(#nm)"><rect class="a sweep ${c.delay(0)}" x="${gx}" y="${gy}" width="220" height="${rows * gp}" fill="url(#sw)" transform="translate(-260 0)"/></g>`);
 
-  // Role, place, tagline.
-  const ty = gy + rows * gp + 58;
-  const fd = c.delay(2.6);
-  out.push(`<g class="${anim('fade', fd)}">`);
-  out.push(c.text(gx + 1, ty, cfg.role, { font: 'sans', weight: 400, size: 34, ls: -0.6 }));
+  // Role, place, tagline (centered).
+  const ty = gy + rows * gp + 56;
+  const fd = c.delay(2.4);
   const meta = [cfg.company ? `@ ${cfg.company}` : null, cfg.location].filter(Boolean).join('  \u00b7  ');
-  if (meta) out.push(c.text(gx + 2, ty + 38, meta, { size: 15, fill: t.muted, ls: 0.4 }));
+  out.push(`<g class="${anim('fade', fd)}">`);
+  out.push(c.text(640, ty, cfg.role, { font: 'sans', weight: 400, size: 32, fill: t.ink, anchor: 'middle', ls: -0.4 }));
+  if (meta) out.push(c.text(640, ty + 34, meta, { size: 14, fill: t.muted, anchor: 'middle', ls: 0.4 }));
   out.push('</g>');
-  out.push(`<g class="${anim('fade', c.delay(3.1))}">`);
-  out.push(`<rect x="${gx + 2}" y="${ty + 66}" width="10" height="10" rx="2" fill="${t.accent}"/>`);
-  out.push(c.text(gx + 22, ty + 76, cfg.tagline, { size: 15, fill: t.accent, ls: 0.3 }));
+  out.push(`<g class="${anim('fade', c.delay(2.9))}">`);
+  out.push(c.text(640, ty + 70, `■  ${cfg.tagline}`, { size: 15, fill: t.accent, anchor: 'middle', ls: 0.3 }));
   out.push('</g>');
-  out.push(c.text(1250, 46, `github.com/${cfg.username}`, { size: 12, fill: t.muted, anchor: 'end', ls: 0.6 }));
+  out.push(c.text(1250, 40, `github.com/${cfg.username}`, { size: 12, fill: t.muted, anchor: 'end', ls: 0.6 }));
   return c.add(...out);
 }
 
