@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/stats.svg?v=3"><img src="./profile/cards/light/stats.svg?v=3" width="49%" alt="GitHub stats: 145 commits, 7 pull requests, 0 issues, 4 stars, 5 public repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/stats.svg?v=3"><img src="./profile/cards/light/stats.svg?v=3" width="49%" alt="GitHub stats: 106 commits, 6 pull requests, 0 issues, 4 stars, 5 public repos"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/languages.svg?v=3"><img src="./profile/cards/light/languages.svg?v=3" width="49%" alt="Languages across my public repositories"></picture>
 </p>
 
