@@ -51,7 +51,8 @@ console.log(`Rendered ${out.length} cards × 2 themes${sample ? ' (sample data)'
 /* ─────────────────────────────────────────────────────────── */
 
 function pic(name, alt, width, href) {
-  const img = `<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/${name}.svg"><img src="./profile/cards/light/${name}.svg" width="${width}" alt="${esc(alt)}"></picture>`;
+  const v = '?v=3';
+  const img = `<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/dark/${name}.svg${v}"><img src="./profile/cards/light/${name}.svg${v}" width="${width}" alt="${esc(alt)}"></picture>`;
   return href ? `<a href="${href}">${img}</a>` : img;
 }
 
